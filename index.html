@@ -114,23 +114,24 @@
 
 <script>
   // Word banks -- all gingerbread/holiday-baking themed.
-  // Two titles were swapped IN PLACE on 2026-12-10 (now Admiral / Commander).
+  // Some words were swapped IN PLACE on 2026-12-10 (e.g. Admiral, Commander,
+  // Ambassador, Maple, Hollyberry...): never delete from these lists.
   // The list must stay 12 long, or every hash shifts and all 61 names on the
   // slides change.
   var TITLES = [
-    "Sir", "Dame", "Captain", "Duke", "Admiral", "Lord", "Commander",
+    "Sir", "Ambassador", "Captain", "Duke", "Admiral", "Lord", "Commander",
     "General", "Professor", "Baron", "Mayor", "Chief"
   ];
   var FLAVORS = [
     "Gingersnap", "Molasses", "Cinnamon", "Nutmeg", "Peppermint",
     "Caramel", "Vanilla", "Clove", "Allspice", "Honeycomb",
-    "Marzipan", "Butterscotch", "Toffee", "Eggnog", "Shortbread"
+    "Marzipan", "Butterscotch", "Toffee", "Eggnog", "Maple"
   ];
   var SURNAMES = [
-    "Jollybelly", "Frostwhisker", "Sugarplum", "Crumblecrust",
-    "Spicebeard", "Snowflake", "Jinglebread", "Sprinklebottom",
-    "Candycane", "Icingtoes", "Doughnut", "Merryfrost",
-    "Cookiecrumb", "Tinseltoes", "Frostingbeard"
+    "Hollyberry", "Frostwhisker", "Sugarplum", "Crumblecrust",
+    "Sleighbell", "Starlight", "Jinglebread", "Gumdrop",
+    "Candycane", "Icingtoes", "Snowglobe", "Merryfrost",
+    "Cookiecrumb", "Tinseltoes", "Pinecone"
   ];
 
   // Simple deterministic string hash (djb2-ish) so a given name
@@ -176,11 +177,10 @@
   // add_team_type_slides.py.
   var NAME_OVERRIDES = {
     "james gilmore": "Chief Vanilla Crumblecrust",
-    "roberto arizmendi": "Baron Nutmeg Doughnut",
+    "roberto arizmendi": "Baron Nutmeg Snowglobe",
     "andrew loucks": "Sir Nutmeg Jinglebread",
     "dan ingle": "Baron Caramel Sugarplum",
-    "rachel taylor": "Dame Molasses Jinglebread",
-    "navya pasapula": "Chief Gingersnap Spicebread"   // matches her slide (hash gives Spicebeard)
+    "navya pasapula": "Chief Gingersnap Spicebread"   // matches her slide (hash gives Sleighbell)
   };
 
   // Map first name (lowercase) -> full name, but ONLY for first names
